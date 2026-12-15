@@ -2,16 +2,16 @@
   <img src="images/logo.png" width="88" height="88" alt="YourAnotherChoice">
 </p>
 
-<h3 align="center">Another choice for your Mac.</h3>
+<h3 align="center">Another choice for the tools you use every day.</h3>
 
 <p align="center">
-  Small, native, open-source apps that each do one thing well.<br>
-  Free. No account, no network, no tracking.
+  Small, focused software that does one thing well:<br>
+  native Mac apps, agent skills, and more to come. Free and open source.
 </p>
 
-<p align="center"><a href="#中文">中文</a></p>
+<p align="center"><a href="https://github.com/YourAnotherChoice/.github/blob/main/profile/README.zh-CN.md">中文</a></p>
 
-### Apps
+### Mac apps
 
 <table>
   <tr>
@@ -32,32 +32,27 @@
   </tr>
 </table>
 
-Also here: [skills](https://github.com/YourAnotherChoice/skills), agent skills for Claude Code, starting with session handover.
+### Agent skills
+
+<table>
+  <tr>
+    <td width="88" align="center"><img src="images/skills.png" width="72" height="72" alt="skills icon"></td>
+    <td>
+      <b><a href="https://github.com/YourAnotherChoice/skills">skills</a></b> · For Claude Code and other agents<br>
+      session-handover: hand agent work to another session, machine or person through plain files, with progress files, a coordinator board and an auto-log.<br>
+      <sub>Claude Code plugin · <a href="https://github.com/YourAnotherChoice/skills#install">Install</a></sub>
+    </td>
+  </tr>
+</table>
 
 ### Principles
 
-- **Native.** Swift, SwiftUI and AppKit. Apple frameworks only, no third-party dependencies.
-- **Quiet.** The apps never go online and collect nothing. Your files stay on your Mac.
-- **Open.** MIT licensed. No in-app purchases, no subscriptions.
-- **Bilingual.** English and Simplified Chinese.
+- **Focused.** Each project does one job, and does it well.
+- **Lightweight.** Built on what the platform already provides: Apple frameworks for the Mac apps, plain files and the Python standard library for the skills. No third-party dependencies.
+- **Private.** Nothing phones home. The apps never go online, and the skills keep everything in local files.
+- **Open.** MIT licensed. No accounts, no in-app purchases, no subscriptions.
 
 ### Contact
 
-Bugs and ideas: open an issue in the app's repository.<br>
+Bugs and ideas: open an issue in the project's repository.<br>
 Everything else: [@neo_yanxiao](https://x.com/neo_yanxiao) on X.
-
----
-
-### 中文
-
-给 Mac 多一个选择：小巧、原生、开源的小工具，一个只做好一件事。免费，不用注册，不联网，不收集数据。
-
-| App | 做什么 | 下载 |
-|---|---|---|
-| [Tessera](https://github.com/YourAnotherChoice/tessera) | 窗口分屏：快捷键或拖拽，把窗口贴到半屏、三分之一、六分之一 | [最新版](https://github.com/YourAnotherChoice/tessera/releases/latest)（macOS 14 及以上） |
-| [Pictor](https://github.com/YourAnotherChoice/pictor) | 截图标注：菜单栏里截图、原地标注、贴图，还能录屏、长截图、识别文字 | [最新版](https://github.com/YourAnotherChoice/pictor/releases/latest)（macOS 15 及以上） |
-
-有问题或建议，欢迎到对应仓库提 Issue，也可以扫码加我微信：
-
-<img src="images/wechat-qr.png" width="140" alt="微信二维码"><br>
-<sub>微信扫码加好友</sub>
