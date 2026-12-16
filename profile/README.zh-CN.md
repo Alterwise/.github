@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="88" height="88" alt="YourAnotherChoice">
+  <img src="images/logo.png" width="88" height="88" alt="Alterwise">
 </p>
 
 <h3 align="center">给每天都在用的工具，多一个选择。</h3>
@@ -9,7 +9,7 @@
   原生 Mac App、agent skills，以后还会有更多。免费开源。
 </p>
 
-<p align="center"><a href="https://github.com/YourAnotherChoice">English</a></p>
+<p align="center"><a href="https://github.com/Alterwise">English</a></p>
 
 ### Mac App
 
@@ -17,17 +17,17 @@
   <tr>
     <td width="88" align="center"><img src="images/tessera.png" width="72" height="72" alt="Tessera 图标"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/tessera">Tessera</a></b> · 窗口分屏<br>
+      <b><a href="https://github.com/Alterwise/tessera">Tessera</a></b> · 窗口分屏<br>
       用快捷键或拖拽，把窗口贴到半屏、三分之一、六分之一。支持自定义布局、多块屏幕和 App 组合。<br>
-      <sub>macOS 14 及以上 · <a href="https://github.com/YourAnotherChoice/tessera/releases/latest">下载最新版</a></sub>
+      <sub>macOS 14 及以上 · <a href="https://github.com/Alterwise/tessera/releases/latest">下载最新版</a></sub>
     </td>
   </tr>
   <tr>
     <td width="88" align="center"><img src="images/pictor.png" width="72" height="72" alt="Pictor 图标"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/pictor">Pictor</a></b> · 截图标注<br>
+      <b><a href="https://github.com/Alterwise/pictor">Pictor</a></b> · 截图标注<br>
       在菜单栏里截图、原地标注、贴图，还能录屏、长截图，在本机识别文字。<br>
-      <sub>macOS 15 及以上 · <a href="https://github.com/YourAnotherChoice/pictor/releases/latest">下载最新版</a></sub>
+      <sub>macOS 15 及以上 · <a href="https://github.com/Alterwise/pictor/releases/latest">下载最新版</a></sub>
     </td>
   </tr>
 </table>
@@ -38,9 +38,9 @@
   <tr>
     <td width="88" align="center"><img src="images/skills.png" width="72" height="72" alt="skills 图标"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/skills">skills</a></b> · 给 Claude Code 等 AI 编程工具用<br>
+      <b><a href="https://github.com/Alterwise/skills">skills</a></b> · 给 Claude Code 等 AI 编程工具用<br>
       session-handover：通过纯文本文件，把 agent 的工作交给另一个会话、另一台电脑或另一个人接着做，带进度文件、协调看板和自动日志。<br>
-      <sub>Claude Code 插件 · <a href="https://github.com/YourAnotherChoice/skills#install">安装说明</a></sub>
+      <sub>Claude Code 插件 · <a href="https://github.com/Alterwise/skills#install">安装说明</a></sub>
     </td>
   </tr>
 </table>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="88" height="88" alt="YourAnotherChoice">
+  <img src="images/logo.png" width="88" height="88" alt="Alterwise">
 </p>
 
 <h3 align="center">Another choice for the tools you use every day.</h3>
@@ -9,7 +9,7 @@
   native Mac apps, agent skills, and more to come. Free and open source.
 </p>
 
-<p align="center"><a href="https://github.com/YourAnotherChoice/.github/blob/main/profile/README.zh-CN.md">中文</a></p>
+<p align="center"><a href="https://github.com/Alterwise/.github/blob/main/profile/README.zh-CN.md">中文</a></p>
 
 ### Mac apps
 
@@ -17,17 +17,17 @@
   <tr>
     <td width="88" align="center"><img src="images/tessera.png" width="72" height="72" alt="Tessera icon"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/tessera">Tessera</a></b> · Window snapping<br>
+      <b><a href="https://github.com/Alterwise/tessera">Tessera</a></b> · Window snapping<br>
       Snap windows into halves, thirds and sixths with a shortcut or a drag. Custom layouts, multiple displays, app workspaces.<br>
-      <sub>macOS 14 or later · <a href="https://github.com/YourAnotherChoice/tessera/releases/latest">Download</a></sub>
+      <sub>macOS 14 or later · <a href="https://github.com/Alterwise/tessera/releases/latest">Download</a></sub>
     </td>
   </tr>
   <tr>
     <td width="88" align="center"><img src="images/pictor.png" width="72" height="72" alt="Pictor icon"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/pictor">Pictor</a></b> · Screenshots<br>
+      <b><a href="https://github.com/Alterwise/pictor">Pictor</a></b> · Screenshots<br>
       Capture, annotate and pin screenshots from the menu bar. Screen recording, scrolling capture and on-device text recognition.<br>
-      <sub>macOS 15 or later · <a href="https://github.com/YourAnotherChoice/pictor/releases/latest">Download</a></sub>
+      <sub>macOS 15 or later · <a href="https://github.com/Alterwise/pictor/releases/latest">Download</a></sub>
     </td>
   </tr>
 </table>
@@ -38,9 +38,9 @@
   <tr>
     <td width="88" align="center"><img src="images/skills.png" width="72" height="72" alt="skills icon"></td>
     <td>
-      <b><a href="https://github.com/YourAnotherChoice/skills">skills</a></b> · For Claude Code and other agents<br>
+      <b><a href="https://github.com/Alterwise/skills">skills</a></b> · For Claude Code and other agents<br>
       session-handover: hand agent work to another session, machine or person through plain files, with progress files, a coordinator board and an auto-log.<br>
-      <sub>Claude Code plugin · <a href="https://github.com/YourAnotherChoice/skills#install">Install</a></sub>
+      <sub>Claude Code plugin · <a href="https://github.com/Alterwise/skills#install">Install</a></sub>
     </td>
   </tr>
 </table>
